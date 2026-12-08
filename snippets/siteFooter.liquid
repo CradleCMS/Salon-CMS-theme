@@ -1,0 +1,32 @@
+<footer>
+    <div class="wrapper footer-image-links">
+        <div>
+            {% if settings.footerLogoImage %}
+            <img src="/logo.png" alt="{{ site.name }}" tabindex="0" class="footer-logo">
+            {% endif %}
+            {% unless settings.footer_about_shop == ""%}
+            <p>{{ settings.footer_about_shop | t:'default' }}</p> 
+            {% endunless %}
+            {% if settings.social_show_links %}
+            <nav>
+                {% include 'socialmedia-icon-links' %}
+            </nav>
+            {% endif %}
+        </div>
+        <div class="footer-linklist-box">
+            {% if settings.footerQuickLinksEnable %}
+               {% for linkList in settings.footerLinkLists %}
+                <nav class="footer-linklist">
+                     <header class="footer-linklist-title"><strong>{{ linkList.footerLinkListTitle | t:'default' }}</strong></header>
+                     {% for link in navigation[linkList.footerLinkList].links %}
+                     <a href="{{ link | url }}">{{ link.title }}</a>
+                     {% endfor %}
+                </nav>
+               {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    <div class="wrapper">
+        <p class="footer-copyright">{{ 'Copyright &copy;' | t }} <script>document.write(new Date().getFullYear())</script> - {{ site.name }} - {{ lang.all_rights_reserved | def:'All rights reserved' | t }}</p>
+    </div>
+</footer>

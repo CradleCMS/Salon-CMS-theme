@@ -1,0 +1,671 @@
+{
+  "name": "Salon CMS theme",
+  "version": "0.1.0",
+  "developer": "Cradle Systems",
+  "description": "Salon theme",
+  "source": "https://github.com/CradleCMS/Salon-CMS-theme",
+  "homepage": "https://cradlecms.com",
+  "support": "mailto:hi@cradlecms.com",
+  "sections": [
+    {
+      "key": "global_settings",
+      "type": "section",
+      "caption": "Global settings",
+      "settings": [
+        {
+          "caption": "Border radius",
+          "key": "ok-br",
+          "options": [
+            {
+              "caption": "None",
+              "value": "0"
+            },
+            {
+              "caption": "Tiny",
+              "value": "0.25rem"
+            },
+            {
+              "caption": "Medium",
+              "value": "0.5rem"
+            },
+            {
+              "caption": "Large",
+              "value": "1rem"
+            },
+            {
+              "caption": "XL",
+              "value": "2rem"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "caption": "Body font",
+          "description": "Make sure to provide both font-file formats",
+          "key": "fontBodyHeader",
+          "type": "header"
+        },
+        {
+          "caption": "Line height",
+          "key": "fontBodyLH",
+          "max": "2",
+          "min": "1",
+          "step": "0.1",
+          "type": "number"
+        },
+        {
+          "caption": "Use custom font",
+          "key": "fontBodyEnable",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Font woff2",
+          "key": "fontBodyWOFF2",
+          "type": "asset"
+        },
+        {
+          "caption": "Font TTF",
+          "key": "fontBodyTTF",
+          "type": "asset"
+        },
+        {
+          "caption": "Header font",
+          "description": "Make sure to provide both font-file formats",
+          "key": "fontHeadingHeader",
+          "type": "header"
+        },
+        {
+          "caption": "Use custom font",
+          "key": "fontHeadingEnable",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Font woff2",
+          "key": "fontHeadingWOFF2",
+          "type": "asset"
+        },
+        {
+          "caption": "Font TTF",
+          "key": "fontHeadingTTF",
+          "type": "asset"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "colors",
+      "type": "section",
+      "caption": "Colors",
+      "settings": [
+        {
+          "caption": "General colors",
+          "key": "general_colors",
+          "type": "header"
+        },
+        {
+          "caption": "Bg color",
+          "default": "#ffffff",
+          "description": "Main bg color",
+          "key": "color-bg-0",
+          "type": "color"
+        },
+        {
+          "caption": "Heading color",
+          "default": "#111111",
+          "description": "Used for headings: h1, h2, h3 and h4",
+          "key": "color-hc-0",
+          "type": "color"
+        },
+        {
+          "caption": "Text color",
+          "default": "#000000",
+          "description": "Used for most text",
+          "key": "color-tc-0",
+          "type": "color"
+        },
+        {
+          "caption": "Button and accent",
+          "default": "#3e67fa",
+          "description": "Accent color used mainly for buttons",
+          "key": "color-accent-0",
+          "type": "color"
+        },
+        {
+          "caption": "Button text",
+          "default": "#ffffff",
+          "key": "color-accent-txt",
+          "type": "color"
+        },
+        {
+          "caption": "Accent text color",
+          "default": "#3173de",
+          "description": "Used for links and similar",
+          "key": "color-tc-accent",
+          "type": "color"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "heroSection",
+      "type": "section",
+      "caption": "Hero",
+      "settings": [
+        {
+          "caption": "Image",
+          "description": "1200px x 500px",
+          "key": "heroImage",
+          "type": "image"
+        },
+        {
+          "caption": "Title",
+          "key": "heroTitle",
+          "type": "text"
+        },
+        {
+          "caption": "Byline",
+          "key": "heroByline",
+          "type": "text"
+        },
+        {
+          "caption": "Text",
+          "key": "heroText",
+          "type": "textarea"
+        },
+        {
+          "caption": "Button link",
+          "description": "Add a link to external booking or ordering service, a page on the site or to the booking section",
+          "key": "heroLink",
+          "type": "text"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "serviceSection",
+      "type": "section",
+      "caption": "Services",
+      "settings": [
+        {
+          "caption": "Services",
+          "key": "serviceInfo",
+          "settings": [
+            {
+              "caption": "Title",
+              "key": "title",
+              "type": "text"
+            },
+            {
+              "caption": "Description",
+              "key": "desc",
+              "type": "text"
+            },
+            {
+              "caption": "Price",
+              "key": "price",
+              "type": "text"
+            }
+          ],
+          "type": "struct"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "hoursSection",
+      "type": "section",
+      "caption": "Opening hours",
+      "settings": [
+        {
+          "caption": "Image",
+          "key": "hoursImage",
+          "type": "image"
+        },
+        {
+          "caption": "Message",
+          "key": "hoursMessage",
+          "rows": "6",
+          "type": "textarea"
+        },
+        {
+          "caption": "Monday",
+          "key": "hoursMon",
+          "type": "header"
+        },
+        {
+          "caption": "Opening",
+          "key": "hoursMonOpen",
+          "type": "text"
+        },
+        {
+          "caption": "Close",
+          "key": "hoursMonClose",
+          "type": "text"
+        },
+        {
+          "caption": "Tuesday",
+          "key": "hoursTue",
+          "type": "header"
+        },
+        {
+          "caption": "Opening",
+          "key": "hoursTueOpen",
+          "type": "text"
+        },
+        {
+          "caption": "Close",
+          "key": "hoursTueClose",
+          "type": "text"
+        },
+        {
+          "caption": "Wednesday",
+          "key": "hoursWed",
+          "type": "header"
+        },
+        {
+          "caption": "Opening",
+          "key": "hoursWedOpen",
+          "type": "text"
+        },
+        {
+          "caption": "Close",
+          "key": "hoursWedClose",
+          "type": "text"
+        },
+        {
+          "caption": "Thursday",
+          "key": "hoursThu",
+          "type": "header"
+        },
+        {
+          "caption": "Opening",
+          "key": "hoursThuOpen",
+          "type": "text"
+        },
+        {
+          "caption": "Close",
+          "key": "hoursThuClose",
+          "type": "text"
+        },
+        {
+          "caption": "Friday",
+          "key": "hoursFri",
+          "type": "header"
+        },
+        {
+          "caption": "Opening",
+          "key": "hoursFriOpen",
+          "type": "text"
+        },
+        {
+          "caption": "Close",
+          "key": "hoursFriClose",
+          "type": "text"
+        },
+        {
+          "caption": "Saturday",
+          "key": "hoursSat",
+          "type": "header"
+        },
+        {
+          "caption": "Opening",
+          "key": "hoursSatOpen",
+          "type": "text"
+        },
+        {
+          "caption": "Close",
+          "key": "hoursSatClose",
+          "type": "text"
+        },
+        {
+          "caption": "Sunday",
+          "key": "hoursSun",
+          "type": "header"
+        },
+        {
+          "caption": "Opening",
+          "key": "hoursSunOpen",
+          "type": "text"
+        },
+        {
+          "caption": "Close",
+          "key": "hoursSunClose",
+          "type": "text"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "contactSection",
+      "type": "section",
+      "caption": "Contact",
+      "settings": [
+        {
+          "caption": "Message",
+          "key": "contactMessage",
+          "rows": "6",
+          "type": "textarea"
+        },
+        {
+          "caption": "Link",
+          "key": "contactLink",
+          "type": "text"
+        },
+        {
+          "caption": "Show social links",
+          "key": "contactSocial",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Address",
+          "key": "addressHeader",
+          "type": "header"
+        },
+        {
+          "caption": "Name",
+          "key": "addressTitle",
+          "type": "text"
+        },
+        {
+          "caption": "Street address",
+          "key": "addressStreet",
+          "type": "text"
+        },
+        {
+          "caption": "Postal code",
+          "key": "addressPostalCode",
+          "type": "text"
+        },
+        {
+          "caption": "Postal address",
+          "key": "addressPostalRegion",
+          "type": "text"
+        },
+        {
+          "caption": "Map",
+          "key": "addressMap",
+          "type": "header"
+        },
+        {
+          "caption": "Map image",
+          "description": "500px x 400px",
+          "key": "contactImage",
+          "type": "image"
+        },
+        {
+          "caption": "Map links",
+          "key": "contactMapLinks",
+          "settings": [
+            {
+              "caption": "Title",
+              "key": "title",
+              "type": "text"
+            },
+            {
+              "caption": "Link",
+              "key": "link",
+              "type": "text"
+            }
+          ],
+          "type": "struct"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "header",
+      "type": "section",
+      "caption": "Header",
+      "settings": [
+        {
+          "caption": "Use Header",
+          "key": "headerEnable",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Main nav linklist",
+          "default": "Select linklist",
+          "key": "main_nav",
+          "type": "linklist"
+        },
+        {
+          "caption": "Select nav style",
+          "key": "navStyle",
+          "options": [
+            {
+              "caption": "Default",
+              "value": ""
+            },
+            {
+              "caption": "Extended nav",
+              "value": "extendedNav"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "caption": "Logo in header",
+          "description": "Use logo uploaded in site settings",
+          "key": "headerUseLogo",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Logo height",
+          "description": "Default logo height is 5rem",
+          "key": "logoHeight",
+          "options": [
+            {
+              "caption": "Small",
+              "value": "40px"
+            },
+            {
+              "caption": "Medium",
+              "value": "50px"
+            },
+            {
+              "caption": "Maximum",
+              "value": "60px"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "caption": "Logo byline",
+          "key": "headerByline",
+          "type": "text"
+        },
+        {
+          "caption": "Searchbox in header",
+          "description": "Toggle on or off for searchbox in header",
+          "key": "headerUseSearch",
+          "type": "checkbox"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "footer",
+      "type": "section",
+      "caption": "Footer",
+      "settings": [
+        {
+          "caption": "Use Footer",
+          "key": "footerEnable",
+          "type": "checkbox"
+        },
+        {
+          "caption": "About us text",
+          "key": "footer_about_shop",
+          "rows": "6",
+          "type": "textarea"
+        },
+        {
+          "caption": "Use logo in footer",
+          "key": "footerLogoImage",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Show footer links",
+          "default": true,
+          "key": "footerQuickLinksEnable",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Select footer linklists",
+          "description": "Create link-lists under Navigation",
+          "key": "footerLinkLists",
+          "settings": [
+            {
+              "caption": "Title",
+              "key": "footerLinkListTitle",
+              "type": "text"
+            },
+            {
+              "caption": "Footer link list",
+              "default": "footer",
+              "key": "footerLinkList",
+              "type": "linklist"
+            }
+          ],
+          "type": "struct"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "closed",
+      "type": "section",
+      "caption": "Closed site",
+      "settings": [
+        {
+          "caption": "Background image",
+          "key": "closed_header_bg_image",
+          "type": "header"
+        },
+        {
+          "caption": "Use image for background",
+          "key": "closed_bgimage_use",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Background image",
+          "description": "Format: jpg-file, minimum 1024px x 1024p",
+          "filename": "closed-bg.jpg",
+          "key": "closed_bgimage",
+          "type": "asset"
+        },
+        {
+          "caption": "Message",
+          "key": "closed_header_text",
+          "type": "header"
+        },
+        {
+          "caption": "Title",
+          "key": "closed_title",
+          "type": "text"
+        },
+        {
+          "caption": "Text",
+          "key": "closed_text",
+          "type": "text"
+        },
+        {
+          "caption": "Image",
+          "key": "closed_header_fg_image_header",
+          "type": "header"
+        },
+        {
+          "caption": "Show image",
+          "key": "closed_fgimage_use",
+          "type": "checkbox"
+        },
+        {
+          "caption": "Size",
+          "key": "closed_fgimage_size",
+          "options": [
+            {
+              "caption": "Small, 150px",
+              "value": "150"
+            },
+            {
+              "caption": "Medium, 300px",
+              "value": "300"
+            },
+            {
+              "caption": "Maximum, 500px",
+              "value": "500"
+            }
+          ],
+          "type": "select"
+        },
+        {
+          "caption": "Upload image",
+          "description": "Format: png-file, 500px wide",
+          "filename": "closed-fg.png",
+          "key": "closed_fgimage",
+          "type": "asset"
+        },
+        {
+          "caption": "Button",
+          "key": "closed_header_button",
+          "type": "header"
+        },
+        {
+          "caption": "Button text",
+          "key": "closed_button_text",
+          "type": "text"
+        },
+        {
+          "caption": "Add link",
+          "key": "closed_button_link",
+          "type": "text"
+        }
+      ],
+      "default": null
+    },
+    {
+      "key": "social_media",
+      "type": "section",
+      "caption": "Social Media",
+      "settings": [
+        {
+          "caption": "Social links",
+          "description": "All links must begin with \u003ci\u003ehttp://\u003c/i\u003e or \u003ci\u003ehttps://\u003c/i\u003e",
+          "key": "social_links",
+          "type": "header"
+        },
+        {
+          "caption": "Facebook URL",
+          "key": "social_facebook_url",
+          "type": "text"
+        },
+        {
+          "caption": "Instagram URL",
+          "key": "social_instagram_url",
+          "type": "text"
+        },
+        {
+          "caption": "Twitter URL",
+          "key": "social_twitter_url",
+          "type": "text"
+        },
+        {
+          "caption": "YouTube URL",
+          "key": "social_youtube_url",
+          "type": "text"
+        },
+        {
+          "caption": "LinkedIn URL",
+          "key": "social_linkedin_url",
+          "type": "text"
+        },
+        {
+          "caption": "Pinterest URL",
+          "key": "social_pinterest_url",
+          "type": "text"
+        }
+      ],
+      "default": null
+    }
+  ]
+}
