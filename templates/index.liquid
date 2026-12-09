@@ -124,8 +124,7 @@
               <strong itemprop="name">{{ settings.addressTitle }}</strong><br>
               <span itemprop="streetAddress">{{ settings.addressStreet }}</span><br>
               <span itemprop="postalCode">{{ settings.addressPostalCode }}</span> <span itemprop="addressRegion">{{ settings.addressPostalRegion }}</span><br><br>
-              <a href="tel:0812345678"><strong><span itemprop="telephone">08-123 45 67</span></strong></a><br>
-              <a href="mailto:hej@glowy.se"><strong><span itemprop="email">hej@glowy.se</span></strong></a>
+              <a href="tel:{{ settings.addressPhoneFull }}"><strong><span itemprop="telephone">{{ settings.addressPhone }}</span></strong></a><br>
             </address>
             {% if settings.contactSocial %}
               <div>

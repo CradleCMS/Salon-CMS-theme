@@ -27,6 +27,6 @@
         </div>
     </div>
     <div class="wrapper">
-        <p class="footer-copyright">{{ 'Copyright &copy;' | t }} <script>document.write(new Date().getFullYear())</script> - {{ site.name }} - {{ lang.all_rights_reserved | def:'All rights reserved' | t }}</p>
+        <p class="footer-copyright">{{ 'Copyright &copy;' | t }} {{ "today" | date:"%Y" }} - {{ site.name }} - {{ lang.all_rights_reserved | def:'All rights reserved' | t }}</p>
     </div>
 </footer>

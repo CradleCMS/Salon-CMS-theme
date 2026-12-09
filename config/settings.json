@@ -382,6 +382,18 @@
           "type": "text"
         },
         {
+          "caption": "Readable phone number",
+          "description": "Easily read format",
+          "key": "addressPhone",
+          "type": "text"
+        },
+        {
+          "caption": "Full phone number",
+          "description": "Used for calling, should contain countrycode",
+          "key": "addressPhoneFull",
+          "type": "text"
+        },
+        {
           "caption": "Map",
           "key": "addressMap",
           "type": "header"

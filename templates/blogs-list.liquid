@@ -17,10 +17,8 @@
             {% endif %}
             {% unless blog.articles == empty %}
                 <section class="article-list">
-                    <hr>
                     {% for article in blog.articles %}
                         {% include 'articleCard' %}
-                        <hr>
                 	{% endfor %}
             	</section>
             {% endunless %}
