@@ -54,7 +54,7 @@
           </tr>
           <tr itemprop="openingHoursSpecification" itemscope itemtype="https://schema.org/OpeningHoursSpecification">
               <td itemprop="dayOfWeek" href="https://schema.org/Tuesday">{{ 'Tuesday' | t }}</td>
-              <td
+              <td>
                   {% if settings.hoursTueOpen %}
                     <time itemprop="opens" content="{{ settings.hoursTueOpen }}">{{ settings.hoursTueOpen }}</time> - <time itemprop="closes" content="{{ settings.hoursTueClose }}">{{ settings.hoursTueClose }}</time>
                   {% else %}{{ 'Closed' | t }}{% endif %}
